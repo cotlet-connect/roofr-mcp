@@ -113,6 +113,68 @@ python3 roofr_agent.py tools     # list Cotlet.dev tools
 python3 roofr_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Roofr
+
+These are real jobs Roofr users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Roofr account.
+
+### Proposals and follow-up
+
+#### Can ChatGPT or Claude follow up my Roofr proposals for me?
+
+Yes. Roofr's Zapier app only tells another app when a proposal is sent, viewed, signed or lost. With Cotlet, ChatGPT or Claude reads your signed-in Roofr account, finds proposals viewed but not signed and drafts a follow-up for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "Find Roofr proposals customers viewed but did not sign this week and draft a follow-up to each. Send nothing until I say yes."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every Monday from n8n, Make or Zapier to get the list of open proposals.
+
+#### Can ChatGPT or Claude work out my close rate in Roofr?
+
+Yes. With Cotlet, your agent counts the proposals you sent this month in your signed-in Roofr account and how many were signed or lost, then gives you the close rate. Roofr has no export of proposals, so the agent reads the numbers from the proposal pages.
+
+Ask your agent: "How many Roofr proposals did I send this month, and how many were signed or lost? Give me the close rate."
+
+As an API endpoint: Yes. Save the monthly count as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script to fill a sales sheet.
+
+### Job board
+
+#### Can AI keep my Roofr job board moving and show which jobs are stuck?
+
+Yes. Roofr's board automations move jobs on rules you set. With Cotlet, ChatGPT or Claude reads your signed-in Roofr board, lists jobs that sat in one stage for over 7 days and suggests the next step for each. Nothing changes until you say yes.
+
+Ask your agent: "Which Roofr jobs have sat in one stage for over 7 days? Suggest the next step for each and move nothing yet."
+
+As an API endpoint: Yes. Save the stuck-jobs check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to post the list to Slack.
+
+### Leads and reports
+
+#### Can ChatGPT or Claude check which new Roofr leads still need a roof report?
+
+Yes. With Cotlet, your agent reads this week's new leads in your signed-in Roofr account and lists the ones with no measurement report yet, with address and customer. Ordering a report costs money, so Cotlet does not pay for it. You order it yourself.
+
+Ask your agent: "Which new Roofr leads this week still need a roof report? List the address and customer. Do not order anything."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to email you the leads waiting for a report.
+
+### Invoices and payments
+
+#### Can ChatGPT or Claude chase my unpaid invoices in Roofr?
+
+Yes. With Cotlet, ChatGPT or Claude lists the unpaid invoices in your signed-in Roofr account that are over 14 days old, with the job, total and days overdue, and drafts a reminder for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "List unpaid Roofr invoices over 14 days old and draft a short reminder for each customer. Send nothing yet."
+
+As an API endpoint: Yes. Save the unpaid-invoice list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Data into sheets and CRM
+
+#### Can I get my Roofr proposals and invoices into QuickBooks, a CRM or a spreadsheet without Zapier?
+
+Yes. Roofr has no public API, and its Zapier app has 8 triggers and 1 action. With Cotlet, your agent reads signed proposals and invoices in your Roofr account and adds them as rows to your sheet, CRM or QuickBooks, signed in in the same Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Put every signed Roofr proposal from this month in my Google Sheet with customer, address and total. Show me the rows first."
+
+As an API endpoint: Yes. Save the signed-proposals read as an endpoint in Cotlet that returns customer, address and total, and call it weekly from Google Sheets, n8n or Make.
+
 ## Questions from Roofr users
 
 **Does Roofr have an API?**
